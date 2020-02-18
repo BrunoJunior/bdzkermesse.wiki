@@ -32,3 +32,10 @@ La page d'accueil affiche :
  * visualiser le planning bénévoles (uniquement sur la dernière kermesse)
  
  # Zone utilisateur
+Cette zone permet de se déconnecter et de modifier ses informations de compte.
+[[images/nav_top.png]]
+En haut à gauche, cliquer sur «LA Kermesse» permet de retourner sur la page d'accueil.  
+En haut à droite, un petit menu apparait :
+[[images/nav_top_user.png]]
+ * Éditer : modifier ses informations (mot de passe, nom de l'établissement)
+ * Déconnexion : retour à la page de connexion ([[Connexion]])
