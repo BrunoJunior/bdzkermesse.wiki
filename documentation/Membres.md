@@ -11,6 +11,5 @@ Les "Gestionnaires de factures" recevront :
 # Modification [[images/modification.png]]
 Cette section est exactement la même que pour la création d'un membre.
  
-# Contacter un membre
+# Contacter un membre [[images/contacter.png]]
 N'importe qui ayant accès au compte de l'établissement pourra contacter facilement les membres enregistrés.  
-[[images/contacter.png]]
