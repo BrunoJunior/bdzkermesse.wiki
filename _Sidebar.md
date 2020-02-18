@@ -1,2 +1,2 @@
 * Doc
-  * [[Inscription|documentation/Inscription]]
+  * [[Inscription|Inscription]]
