@@ -6,3 +6,4 @@ Ce wiki a pour but de présenter les différentes fonctionnalités de l’applic
 [[Connexion]]
 
 # Page d’accueil
+[[Accueil]]
