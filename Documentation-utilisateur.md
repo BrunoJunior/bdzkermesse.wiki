@@ -1,1 +1,0 @@
-Ce wiki a pour but de présenter les différentes fonctionnalités de l’application.
