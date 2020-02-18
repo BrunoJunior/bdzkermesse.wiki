@@ -7,3 +7,6 @@ Ce wiki a pour but de présenter les différentes fonctionnalités de l’applic
 
 # Page d’accueil
 [[Accueil]]
+
+# Gestion des membres
+[[Membres]]
