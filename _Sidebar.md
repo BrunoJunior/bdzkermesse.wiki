@@ -1,2 +1,4 @@
 * Doc
-  * [[Inscription|Inscription]]
+  * [[Inscription]]
+  * [[Connexion]]
+  * [[Accueil]]

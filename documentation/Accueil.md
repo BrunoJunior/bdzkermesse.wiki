@@ -12,7 +12,7 @@ La page d'accueil affiche :
   * Bilan : Affichage du bilan annuel (kermesse + actions)
  
  # Kermesses
- Toutes les kermesses sont reprpsentées de la même manière :  
+ Toutes les kermesses sont représentées de la même manière :  
  [[images/kermesse_card.png]]
  * le titre : Année - Le thème de la kermesse
  * le montant d'un ticket (si vente de tickets)
