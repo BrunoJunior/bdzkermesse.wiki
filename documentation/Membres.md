@@ -13,4 +13,4 @@ Cette section est exactement la même que pour la création d'un membre.
  
 # Contacter un membre
 N'importe qui ayant accès au compte de l'établissement pourra contacter facilement les membres enregistrés.  
-[[images/contact.png]]
+[[images/contacter.png]]
