@@ -10,3 +10,6 @@ Ce wiki a pour but de présenter les différentes fonctionnalités de l’applic
 
 # Gestion des membres
 [[Membres]]
+
+# Gestion des actions annuelles
+[[Actions]]
