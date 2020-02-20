@@ -51,3 +51,4 @@ Elle affiche les informations suivantes :
  * La liste des recettes sous forme de tableau avec total
    * Une recette peut être supprimée ou modifier
  * La liste des dépenses sous forme de tableau avec total
+   * Une dépense peut être supprimée ou modifier
