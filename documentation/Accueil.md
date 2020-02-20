@@ -33,7 +33,7 @@ La page d'accueil affiche :
  
  # Zone utilisateur
 Cette zone permet de se déconnecter et de modifier ses informations de compte.
-[[images/nav_top.png]]
+[[images/nav_top_logo.png]]
 En haut à gauche, cliquer sur «LA Kermesse» permet de retourner sur la page d'accueil.  
 En haut à droite, un petit menu apparait :
 [[images/nav_top_user.png]]
