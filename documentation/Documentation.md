@@ -13,3 +13,6 @@ Ce wiki a pour but de présenter les différentes fonctionnalités de l’applic
 
 # Gestion des actions annuelles
 [[Actions]]
+
+# Le coeur de l'application
+[[Kermesse]]

@@ -4,3 +4,5 @@
   * [[Accueil]]
   * [[Membres]]
   * [[Actions]]
+  * [[Kermesse]]
+    * [[Activité]]
