@@ -7,3 +7,4 @@
   * [[Kermesse]]
     * [[Activité]]
     * [[Planning]]
+  * [[Bilan]]
