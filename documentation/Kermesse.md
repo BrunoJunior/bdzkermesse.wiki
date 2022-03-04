@@ -61,7 +61,7 @@ Souvent, la kermesse d'une année reprend une bonne partie des activités de la 
 De plus, les recettes de type «Repport stock» (on verra ce que c'est plus tard) seront transformées en tant que dépenses sur les activités correspondantes dans la nouvelle kermesse.
 
 ## Nouvelle recette [[images/card_kermesse_recette.png]]
-[[images/creation_recette.png]]
+[[images/creation_recette.png]]  
 Une recette est une entrée d'argent. Les valeurs à renseigner sont assez simples :
  * La date à laquelle l'argent a été récolté
  * L'activité sur laquelle cet argent a été récolté
@@ -72,7 +72,7 @@ Une recette est une entrée d'argent. Les valeurs à renseigner sont assez simpl
 Une activité peut avoir plusieurs recettes.  
 
 ## Nouvelle dépense [[images/card_kermesse_depense.png]]
-[[images/creation_depense.png]]
+[[images/creation_depense.png]]  
 Une dépense représente un achat effectué pour une ou plusieurs activités.  
 En effet, il peut arriver qu'un même ticket de caisse (par exemple) ait servi à acheter du matériel pour deux activités différentes.  
 Dans ce cas, une seule dépense doit être créée mais un découpage par activité est à effectuer.  
@@ -88,7 +88,7 @@ Voilà comment faire :
  1. Renseigner les activités associées
     1. Cliquer sur le bouton [[images/lier_ticket.png]]
     1. Une nouvelle zone est créée.  
-    [[images/lier_activite_ticket.png]]
+    [[images/lier_activite_ticket.png]]  
     1. Par défaut le montant est initialisé avec :
         * Le montant du ticket pour la première activité associée
         * Le montant restant non attribué lors des autres associations
