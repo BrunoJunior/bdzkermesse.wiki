@@ -6,3 +6,4 @@
   * [[Actions]]
   * [[Kermesse]]
     * [[Activité]]
+    * [[Planning]]

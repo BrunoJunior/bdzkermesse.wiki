@@ -12,7 +12,8 @@ La page d'accueil affiche :
   * Bilan : Affichage du bilan annuel (kermesse + actions)
  
  # Kermesses
- Toutes les kermesses sont représentées de la même manière :  
+ Toutes les kermesses sont représentées de la même manière :
+
  [[images/kermesse_card.png]]
  * le titre : Année - Le thème de la kermesse
  * le montant d'un ticket (si vente de tickets)
@@ -21,7 +22,8 @@ La page d'accueil affiche :
  * les bénéfices
  * une zone d'actions
  
- [[images/kermesse_card_actions.png]]  
+ [[images/kermesse_card_actions.png]]
+
  De gauche à droite :
  * afficher en détail la kermesse
  * éditer les informations de la kermesse
@@ -34,7 +36,8 @@ La page d'accueil affiche :
  # Zone utilisateur
 Cette zone permet de se déconnecter et de modifier ses informations de compte.
 [[images/nav_top_logo.png]]
-En haut à gauche, cliquer sur «LA Kermesse» permet de retourner sur la page d'accueil.  
+En haut à gauche, cliquer sur «LA Kermesse» permet de retourner sur la page d'accueil.
+
 En haut à droite, un petit menu apparait :
 [[images/nav_top_user.png]]
  * Éditer : modifier ses informations (mot de passe, nom de l'établissement)

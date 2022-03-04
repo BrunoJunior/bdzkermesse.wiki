@@ -1,5 +1,7 @@
-Vous avez crée votre kermesse, bien joué !  
-Maintenant, il faudrait peut-être y mettre des activités ;)  
+Vous avez crée votre kermesse, bien joué !
+
+Maintenant, il faudrait peut-être y mettre des activités ;)
+
 Une activité peut être :
  * un stand (pêche à la ligne, bar, crêpes ...)
  * une activité de préparation (montage des stands, préparation du repas ...)
@@ -19,13 +21,14 @@ Cette action ouvre une fenêtre de création en deux parties :
     * accepte-t-elle les tickets comme "règlement" ?
  1. Les créneaux horaires. Ils permettent de découper l'activité en plusieurs créneau dans la journée pour que les bénévoles puissent choisir l'activité et le créneau qui leur convoiennent le mieux. Cela permet également de bien préciser le temps de présence demandé aux bénévoles.
     1. Il faut commencer par cliquer sur le bouton [[images/nouveau_creneau.png]]
-    1. Une nouvelle zone apparaît, il faut y préciser :  
+    2. Une nouvelle zone apparaît, il faut y préciser :
     [[images/activite_creneau.png]]
         1. le nombre de bénévoles requis
         1. la plage horaire (début / fin)
     1. Un créneau peut être supprimer en cliquant sur le bouton [[images/supprimer_creneau.png]]
 
-Après la création de l'activité, sa carte est affichée à la liste (triée par ordre alphabétique).  
+Après la création de l'activité, sa carte est affichée à la liste (triée par ordre alphabétique).
+
 [[images/activite_card.png]]
 
 # Zones de la carte
@@ -46,3 +49,5 @@ La carte comporte plusieurs zone :
 
 # Recettes et Dépenses
 L'ajout de recettes et de dépenses est également le même que lors de l'ajout sur la kermesse : [Voir sur Kermesse](./Kermesse#nouvelle-recette-)
+
+# Gestion des bénévoles
