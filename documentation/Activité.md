@@ -51,3 +51,17 @@ La carte comporte plusieurs zone :
 L'ajout de recettes et de dépenses est également le même que lors de l'ajout sur la kermesse : [Voir sur Kermesse](./Kermesse#nouvelle-recette-)
 
 # Gestion des bénévoles
+Cet écran liste les bénévoles qui se sont inscrits. 
+Les membres peuvent valider ou refuser l'inscription d'un bénévole.
+Les demandes d'inscription sont regroupées par tranche horaire.
+
+[[images/gestion_benevoles_attente.png]]
+
+Une demande en attente apparaitra en jaune. 
+Les membres pourront accepter [[images/gestion_benevoles_accepter.png]] ou refuser [[images/gestion_benevoles_refuser.png]].
+Une demande refusée sera masquée par la suite.
+Une demande acceptée apparaitra en vert.
+
+[[images/gestion_benevole_accepte.png]]
+
+Un membre pourra supprimer une inscription validée en cliquant sur la corbeille.
