@@ -45,4 +45,4 @@ La carte comporte plusieurs zone :
     1. [[images/benevoles_activite.png]] Gérer les bénévoles
 
 # Recettes et Dépenses
-L'ajout de recettes et de dépenses est également le même que lors de l'ajout sur la kermesse : [Voir sur Kermesse](/Kermesse#nouvelle-recette-)
+L'ajout de recettes et de dépenses est également le même que lors de l'ajout sur la kermesse : [Voir sur Kermesse](./Kermesse#nouvelle-recette-)
